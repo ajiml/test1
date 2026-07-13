@@ -1,11 +1,11 @@
-import random
-
-target = random.randint(1, 100)  # 隨機產生 1~100 的目標數字
-low, high = 1, 100  # 初始猜測範圍
-attempts = 0  # 記錄猜測次數
-
-print("猜數字遊戲（範圍縮小版）")
-print(f"請猜一個介於 {low} ~ {high} 之間的數字\n")
+    import random
+    
+    target = random.randint(1, 100)  # 隨機產生 1~100 的目標數字
+    low, high = 1, 100  # 初始猜測範圍
+    attempts = 0  # 記錄猜測次數
+    
+    print("猜數字遊戲（範圍縮小版）")
+    print(f"請猜一個介於 {low} ~ {high} 之間的數字\n")
 
 while True:
     try:
