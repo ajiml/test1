@@ -27,6 +27,6 @@ while True:
     elif guess < target:  # 猜得太小，縮小下限
         low = guess + 1
         print(f"太小了！範圍縮小為 {low} ~ {high}\n")
-    else:  # 猜得太大，縮小上限
+    else:  # 猜得太大，縮小上限 
         high = guess - 1
         print(f"太大了！範圍縮小為 {low} ~ {high}\n")
